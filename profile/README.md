@@ -1,12 +1,12 @@
 # DevOpsel Technology
 
-### Desarrollo de software · Sistemas · DevOps · Automatización
+### Desarrollo de software · Sistemas · DevOps · Automatización · IA aplicada
 
 **Del código a la infraestructura, con soluciones prácticas y mantenibles.**
 
-DevOpsel Technology es una iniciativa profesional freelance dedicada al desarrollo de aplicaciones, la administración de sistemas y la automatización de entornos digitales. Ofrezco servicios a particulares, profesionales y empresas, desde la creación de software hasta su despliegue y mantenimiento.
+DevOpsel Technology es la organización donde agrupo mis proyectos y automatizaciones. Trabajo como freelance en desarrollo backend con Java/Spring Boot y frontend con React/Next.js y TypeScript, con PostgreSQL por detrás; despliego con Docker y Kubernetes/k3s sobre infraestructura propia (Proxmox, Ubuntu Server/Windows Server). También construyo agentes de IA para atención al cliente en web y WhatsApp.
 
-También colaboro como profesional externo con empresas y equipos técnicos que necesiten apoyo por horas, por proyecto o durante una etapa concreta de trabajo. El alcance, la dedicación y la duración se acuerdan según cada necesidad, sin compromiso de continuidad tras finalizar el servicio.
+Colaboro en trabajos concretos: una web nueva, mejorar una aplicación, ordenar un despliegue o automatizar una tarea. El alcance y la duración se acuerdan según cada caso.
 
 ### 🌐 Entornos y Plataformas en Desarrollo
 
@@ -36,20 +36,13 @@ Estas áreas combinan trabajo práctico con especialización técnica continua. 
 <details>
 <summary><strong> 🤝 Servicios y modalidades de colaboración </strong></summary>
 
-Ofrezco soluciones digitales a particulares, profesionales y pymes. También colaboro con empresas y equipos de desarrollo que necesitan apoyo técnico externo, puntual o durante un proyecto.
+Trabajo en encargos concretos: desarrollo web y APIs, despliegues con contenedores, mantenimiento de sistemas y automatizaciones. Puede ser por proyecto o por horas, según lo que requiera cada caso.
 
-- **Desarrollo de aplicaciones:** webs, paneles, APIs, integraciones y evolución de software existente.
-- **Infraestructura y despliegue:** configuración de servidores, contenedores, virtualización y automatización.
-- **Mantenimiento y soporte:** actualizaciones, diagnóstico de incidencias, copias de seguridad y tareas recurrentes.
+- **Desarrollo:** webs, paneles, APIs y evolución de aplicaciones existentes.
+- **Infraestructura:** Docker, k3s/Kubernetes, Proxmox y servidores Linux/Windows.
+- **Automatización:** scripts, CI/CD y agentes de IA para tareas repetitivas o atención al cliente.
 
-| Modalidad | Cuándo encaja |
-|---|---|
-| **Proyecto con alcance cerrado** | Para una web, aplicación, API o trabajo definido, con entregables y condiciones acordados. |
-| **Trabajo por horas** | Para actualizaciones, mejoras, incidencias o tareas concretas. |
-| **Mantenimiento recurrente** | Para revisiones, soporte y evolución de soluciones existentes. |
-| **Refuerzo externo por proyecto** | Para colaborar con el equipo de otra empresa durante una fase o hasta finalizar un proyecto, con duración y dedicación acordadas. |
-
-**Antes de aceptar un encargo**, estudio cada solicitud para valorar su alcance, viabilidad técnica, riesgos, disponibilidad y condiciones de colaboración. La duración y dedicación se acuerdan según el trabajo; no se presupone continuidad una vez finalizado el servicio.
+El alcance y la duración se acuerdan antes de empezar.
 
 </details>
 
@@ -66,7 +59,7 @@ Priorizo soluciones comprensibles, comprobables y fáciles de evolucionar:
 - **Operación:** despliegues reproducibles, automatización, trazabilidad y copias de seguridad cuando corresponda.
 - **Proporcionalidad:** escoger herramientas por su utilidad, sin sobreingeniería.
 
-**Tecnologías y entornos de trabajo:** TypeScript · React · Node.js · PostgreSQL · Linux · Docker · Proxmox · AWS · Ansible · Git · CI/CD. **En profundización:** Java · Spring Boot y orquestación de contenedores. Las herramientas concretas se seleccionan según los requisitos y la experiencia disponible.
+**Tecnologías y entornos de trabajo:** TypeScript · React · Node.js · Java/Spring Boot · PostgreSQL · Linux · Docker · Proxmox · Git · CI/CD. **En exploración:** k3s/Kubernetes, Ansible y DevSecOps.
 
 </details>
 
@@ -113,12 +106,12 @@ La aceptación de contribuciones depende del alcance y mantenimiento de cada rep
 
 ## 📬 Contacto
 
-¿Necesitas una web, mejorar una aplicación existente, mantener tus sistemas o reforzar temporalmente tu equipo técnico? **Cuéntame qué necesitas**, el alcance aproximado y si buscas una colaboración por horas, por proyecto o de mantenimiento. Revisaré la propuesta antes de confirmar disponibilidad y condiciones.
+¿Necesitas una web, mejorar una aplicación, ordenar un despliegue o automatizar una tarea? Escríbeme con una idea del alcance y lo reviso.
 
 **Correo:** [jlmn85@outlook.es](mailto:jlmn85@outlook.es)
 
-**Web:** devopsel.com *(pendiente de habilitar)*
+**Web:** [www.devopsel.com](https://www.devopsel.com)
 
 ---
 
-*DevOpsel Technology · Desarrollo, sistemas y automatización con criterio técnico.*
+*DevOpsel Technology · Proyectos y automatizaciones.*
