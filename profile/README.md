@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B162D&amp;height=160&amp;section=header&amp;text=DEVOPSEL%20TECHNOLOGY&amp;fontSize=42&amp;fontColor=B08D57" alt="DevOpsel Technology: desarrollo, sistemas y cloud" />
+<img src="../images/devopsel-organizacion.webp" width="720" alt="Moneda de DevOpsel Technology con la inscripción Organización" />
 
 </div>
 
